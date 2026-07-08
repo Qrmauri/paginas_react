@@ -1,0 +1,71 @@
+/* ==========================================================
+   VARIABLES.CSS
+   Aquí definimos los "tokens" de diseño: colores, tipografías,
+   espaciados y sombras. Usar variables CSS (--nombre) permite
+   cambiar el tema completo (Claro / Oscuro / Colorido) desde
+   un solo lugar, tocando solo estas variables en tiempo real.
+   ========================================================== */
+
+:root {
+  /* Tipografía: inspirada en editores de código, ya que este
+     dashboard es literalmente el "IDE" de un estudiante */
+  --font-display: 'Space Grotesk', 'Segoe UI', sans-serif;
+  --font-body: 'Inter', 'Segoe UI', sans-serif;
+  --font-mono: 'JetBrains Mono', 'Courier New', monospace;
+
+  /* Tema OSCURO (por defecto) */
+  --bg-deep: #0d1117;
+  --bg-panel: rgba(255, 255, 255, 0.045);
+  --bg-panel-strong: rgba(255, 255, 255, 0.08);
+  --border-soft: rgba(255, 255, 255, 0.09);
+
+  --text-primary: #e6edf3;
+  --text-muted: #8b949e;
+
+  --accent-primary: #7c9eff;   /* indigo suave - acciones principales */
+  --accent-secondary: #f2a65a; /* ámbar cálido - resaltes / activo */
+  --accent-success: #3fb950;
+  --accent-danger: #f85149;
+
+  --radius-md: 14px;
+  --radius-sm: 8px;
+
+  --shadow-glass: 0 8px 32px rgba(0, 0, 0, 0.35);
+  --transition-base: 0.25s ease;
+}
+
+/* Tema CLARO */
+[data-theme='claro'] {
+  --bg-deep: #f4f6fb;
+  --bg-panel: rgba(255, 255, 255, 0.65);
+  --bg-panel-strong: rgba(255, 255, 255, 0.9);
+  --border-soft: rgba(15, 23, 42, 0.08);
+
+  --text-primary: #1a1f2b;
+  --text-muted: #5b6472;
+
+  --accent-primary: #4361ee;
+  --accent-secondary: #e8823a;
+  --accent-success: #2ea043;
+  --accent-danger: #d92d20;
+
+  --shadow-glass: 0 8px 24px rgba(15, 23, 42, 0.08);
+}
+
+/* Tema COLORIDO */
+[data-theme='colorido'] {
+  --bg-deep: #1b1035;
+  --bg-panel: rgba(255, 255, 255, 0.07);
+  --bg-panel-strong: rgba(255, 255, 255, 0.14);
+  --border-soft: rgba(255, 255, 255, 0.14);
+
+  --text-primary: #fbf7ff;
+  --text-muted: #cbb8f0;
+
+  --accent-primary: #ff6ec7;
+  --accent-secondary: #ffd166;
+  --accent-success: #06d6a0;
+  --accent-danger: #ef476f;
+
+  --shadow-glass: 0 8px 34px rgba(255, 110, 199, 0.18);
+}
